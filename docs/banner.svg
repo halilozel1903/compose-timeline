@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-label="compose-timeline: vertical and horizontal timelines and steppers for Jetpack Compose" xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjMTFiY2EyMi0wZTRjLTQxYjYtOGZiNS0zYTUyM2VmOGU5ZWUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaFBG9oPJr60Y9tTWvhFqpuwAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5NGQ0YmY1Ni03YTQwLTRlYTgtYmRhMS01Zjg0M2FkOTA1NTBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoid5Klnfy2ta5DD42cwGawgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggzXMyt6j4Aeu4NBIhB9WITKP12b5tQCzCzVZ38Bvu4+SkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAYhC4ht8T/Gq3T3vkTzX3wAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBq43cWDJBiE784dfoODPBPEMX/40FcrJBNLodfeJeAvZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQEFZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmMxMWJjYTIyLTBlNGMtNDFiNi04ZmI1LTNhNTIzZWY4ZTllZS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmZhZjM3MGUxLWEyN2UtNGU0MC1hNDE0LTJiMjI2ZjYxZjA4YXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDNczK3qPgB67g0EiEH1YhMo/XZvm1ALMLNVnfwG+7j5KJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggxVqHhPN1RucL3F0Qc9VvVVkh21D4IzwwEFU9RJ+ADg6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggNyzkNjShgmgBzqmoxWlilweMpGc7iibFqpeFWlXX4910Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOqOqp0N2llGFGOXgLnpUm+Zc4qGSiT43NAAIj6aa3FqCZquDEpDG7cqstIT9ylbj6YTHuoGE5xfhNYAIJDmqWg=</c2pa:manifest></metadata>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#062B28"/>
+      <stop offset="1" stop-color="#0B4A43"/>
+    </linearGradient>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="0" y1="98" x2="0" y2="330">
+      <stop offset="0" stop-color="#FFB870"/>
+      <stop offset="1" stop-color="#82D5C8"/>
+    </linearGradient>
+    <linearGradient id="hline" gradientUnits="userSpaceOnUse" x1="14" y1="0" x2="190" y2="0">
+      <stop offset="0" stop-color="#FFB870"/>
+      <stop offset="1" stop-color="#82D5C8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#82D5C8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#82D5C8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="560" fill="url(#bg)"/>
+  <circle cx="1060" cy="120" r="260" fill="#0F5C53" opacity="0.35"/>
+  <circle cx="160" cy="520" r="200" fill="#0F5C53" opacity="0.3"/>
+
+  <!-- Title block -->
+  <g font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+    <text x="72" y="150" font-size="50" font-weight="800" fill="#FFFFFF">compose-timeline</text>
+    <text x="74" y="200" font-size="23" fill="#BEE9E1">Timelines and steppers for Jetpack Compose</text>
+    <text x="74" y="234" font-size="23" fill="#BEE9E1">on phones and tablets</text>
+
+    <g font-size="16" font-weight="600">
+      <rect x="72" y="272" width="239" height="38" rx="19" fill="#124F48" stroke="#82D5C8" stroke-opacity="0.5"/>
+      <text x="192" y="297" text-anchor="middle" fill="#E6FFFA">Vertical + horizontal</text>
+      <rect x="323" y="272" width="132" height="38" rx="19" fill="#124F48" stroke="#82D5C8" stroke-opacity="0.5"/>
+      <text x="389" y="297" text-anchor="middle" fill="#E6FFFA">Lazy lists</text>
+      <rect x="72" y="322" width="190" height="38" rx="19" fill="#124F48" stroke="#82D5C8" stroke-opacity="0.5"/>
+      <text x="167" y="347" text-anchor="middle" fill="#E6FFFA">Animated stepper</text>
+      <rect x="274" y="322" width="200" height="38" rx="19" fill="#124F48" stroke="#82D5C8" stroke-opacity="0.5"/>
+      <text x="374" y="347" text-anchor="middle" fill="#E6FFFA">Dashed + gradient</text>
+      <rect x="72" y="372" width="200" height="38" rx="19" fill="#124F48" stroke="#82D5C8" stroke-opacity="0.5"/>
+      <text x="172" y="397" text-anchor="middle" fill="#E6FFFA">Alternating sides</text>
+      <rect x="284" y="372" width="161" height="38" rx="19" fill="#124F48" stroke="#82D5C8" stroke-opacity="0.5"/>
+      <text x="364" y="397" text-anchor="middle" fill="#E6FFFA">Accessibility</text>
+    </g>
+    <text x="74" y="448" font-size="18" fill="#82D5C8">Done · Active with pulse · Upcoming · Error</text>
+  </g>
+
+  <!-- Phone: vertical order timeline -->
+  <g transform="translate(652 70)">
+    <rect x="0" y="0" width="230" height="440" rx="34" fill="#E9F3F1"/>
+    <rect x="8" y="8" width="214" height="424" rx="27" fill="#F4FBF9"/>
+    <rect x="92" y="18" width="46" height="8" rx="4" fill="#C9D6D3"/>
+    <rect x="26" y="44" width="120" height="14" rx="7" fill="#161D1C"/>
+    <rect x="26" y="66" width="86" height="9" rx="4.5" fill="#9AA8A5"/>
+    <!-- connector -->
+    <line x1="52" y1="118" x2="52" y2="276" stroke="#006A60" stroke-width="5" stroke-linecap="round"/>
+    <line x1="52" y1="276" x2="52" y2="300" stroke="#006A60" stroke-width="5" stroke-linecap="round"/>
+    <line x1="52" y1="312" x2="52" y2="400" stroke="#BEC9C6" stroke-width="5" stroke-linecap="round" stroke-dasharray="9 9"/>
+    <!-- items -->
+    <g>
+      <circle cx="52" cy="110" r="15" fill="#006A60"/>
+      <path d="M45 110 l5 5 l9 -10" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="80" y="100" width="100" height="10" rx="5" fill="#161D1C"/>
+      <rect x="80" y="116" width="72" height="8" rx="4" fill="#9AA8A5"/>
+
+      <circle cx="52" cy="176" r="15" fill="#006A60"/>
+      <path d="M45 176 l5 5 l9 -10" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="80" y="166" width="116" height="10" rx="5" fill="#161D1C"/>
+      <rect x="80" y="182" width="84" height="8" rx="4" fill="#9AA8A5"/>
+
+      <circle cx="52" cy="242" r="27" fill="#006A60" opacity="0.18"/>
+      <circle cx="52" cy="242" r="15" fill="#006A60"/>
+      <circle cx="52" cy="242" r="6" fill="#FFFFFF"/>
+      <rect x="80" y="232" width="92" height="10" rx="5" fill="#161D1C"/>
+      <rect x="178" y="230" width="30" height="14" rx="7" fill="#9EF2E4"/>
+      <rect x="80" y="248" width="110" height="8" rx="4" fill="#9AA8A5"/>
+
+      <circle cx="52" cy="330" r="15" fill="#DDE4E1"/>
+      <circle cx="52" cy="330" r="6" fill="#6F7977"/>
+      <rect x="80" y="320" width="104" height="10" rx="5" fill="#6F7977"/>
+      <rect x="80" y="336" width="70" height="8" rx="4" fill="#BEC9C6"/>
+
+      <circle cx="52" cy="398" r="15" fill="#DDE4E1"/>
+      <circle cx="52" cy="398" r="6" fill="#6F7977"/>
+      <rect x="80" y="388" width="80" height="10" rx="5" fill="#6F7977"/>
+      <rect x="80" y="404" width="96" height="8" rx="4" fill="#BEC9C6"/>
+    </g>
+  </g>
+
+  <!-- Tablet: alternating history and a stepper -->
+  <g transform="translate(914 120)">
+    <rect x="0" y="0" width="330" height="360" rx="26" fill="#E9F3F1"/>
+    <rect x="9" y="9" width="312" height="342" rx="19" fill="#F4FBF9"/>
+    <!-- stepper -->
+    <line x1="58" y1="44" x2="136" y2="44" stroke="#006A60" stroke-width="4" stroke-linecap="round"/>
+    <line x1="166" y1="44" x2="194" y2="44" stroke="#006A60" stroke-width="4" stroke-linecap="round"/>
+    <line x1="194" y1="44" x2="244" y2="44" stroke="#BEC9C6" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="46" cy="44" r="12" fill="#006A60"/>
+    <path d="M40 44 l4 4 l8 -8" stroke="#FFFFFF" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="151" cy="44" r="20" fill="#006A60" opacity="0.18"/>
+    <circle cx="151" cy="44" r="12" fill="#006A60"/>
+    <text x="151" y="49" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">2</text>
+    <circle cx="258" cy="44" r="12" fill="#DDE4E1"/>
+    <text x="258" y="49" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#3F4947">3</text>
+    <rect x="28" y="64" width="36" height="7" rx="3.5" fill="#9AA8A5"/>
+    <rect x="133" y="64" width="36" height="7" rx="3.5" fill="#161D1C"/>
+    <rect x="240" y="64" width="36" height="7" rx="3.5" fill="#9AA8A5"/>
+    <!-- alternating timeline -->
+    <line x1="165" y1="98" x2="165" y2="330" stroke="url(#line)" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="165" cy="120" r="11" fill="#FFB870"/>
+    <rect x="186" y="104" width="118" height="44" rx="10" fill="#E3EAE7"/>
+    <rect x="196" y="115" width="70" height="8" rx="4" fill="#161D1C"/>
+    <rect x="196" y="130" width="94" height="7" rx="3.5" fill="#9AA8A5"/>
+    <rect x="96" y="114" width="48" height="10" rx="5" fill="#8B5000"/>
+
+    <circle cx="165" cy="190" r="11" fill="#BA1A1A"/>
+    <rect x="26" y="174" width="118" height="44" rx="10" fill="#FFDAD6"/>
+    <rect x="36" y="185" width="70" height="8" rx="4" fill="#410002"/>
+    <rect x="36" y="200" width="94" height="7" rx="3.5" fill="#BA1A1A" opacity="0.6"/>
+    <rect x="186" y="184" width="48" height="10" rx="5" fill="#BA1A1A"/>
+
+    <circle cx="165" cy="260" r="11" fill="#3A8F80"/>
+    <rect x="186" y="244" width="118" height="44" rx="10" fill="#E3EAE7"/>
+    <rect x="196" y="255" width="70" height="8" rx="4" fill="#161D1C"/>
+    <rect x="196" y="270" width="94" height="7" rx="3.5" fill="#9AA8A5"/>
+    <rect x="96" y="254" width="48" height="10" rx="5" fill="#006A60"/>
+
+    <circle cx="165" cy="326" r="11" fill="#82D5C8"/>
+    <rect x="26" y="312" width="118" height="30" rx="10" fill="#E3EAE7"/>
+    <rect x="36" y="322" width="80" height="8" rx="4" fill="#161D1C"/>
+  </g>
+
+  <!-- Horizontal route under the title -->
+  <g transform="translate(72 474)">
+    <line x1="14" y1="20" x2="190" y2="20" stroke="url(#hline)" stroke-width="5" stroke-linecap="round"/>
+    <line x1="190" y1="20" x2="480" y2="20" stroke="#2E6B63" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 10"/>
+    <circle cx="14" cy="20" r="10" fill="#FFB870"/>
+    <circle cx="170" cy="20" r="22" fill="url(#glow)"/>
+    <circle cx="170" cy="20" r="11" fill="#82D5C8"/>
+    <circle cx="170" cy="20" r="4.5" fill="#062B28"/>
+    <circle cx="326" cy="20" r="10" fill="#0B4A43" stroke="#82D5C8" stroke-width="3"/>
+    <circle cx="480" cy="20" r="10" fill="#0B4A43" stroke="#82D5C8" stroke-width="3"/>
+  </g>
+</svg>
